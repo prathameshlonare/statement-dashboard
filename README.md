@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="public/icons/icon-192x192.png" alt="Statement Dashboard" width="80" />
+  <img src="public/logo.png" alt="Statement Dashboard" width="64" />
   <h1>Statement Dashboard</h1>
   <p><strong>100% offline bank statement analyzer. Your data never leaves your device.</strong></p>
 
